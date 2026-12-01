@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://127.0.0.1:3001/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f7f1">
+  <title>AgriConnect — Farm direct. Bid fair.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./agri connect namma hack_files/css2" rel="stylesheet">
+  <link rel="stylesheet" href="./agri connect namma hack_files/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="http://127.0.0.1:3001/#dashboard" aria-label="AgriConnect home"><span class="brand-mark">a<span>↗</span></span><span>agri<span class="brand-light">connect</span><small>FARM DIRECT. BID FAIR.</small></span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-link" data-page="dashboard"><span class="nav-icon">◫</span>Overview</button>
+        <button class="nav-link" data-page="marketplace"><span class="nav-icon">⌕</span>Marketplace <span class="nav-count" id="market-count">18</span></button>
+        <button class="nav-link" data-page="my-crops"><span class="nav-icon">♧</span>My crop listings</button>
+        <button class="nav-link" data-page="insights"><span class="nav-icon">⌁</span>Market insights</button>
+        <button class="nav-link" data-page="equipment"><span class="nav-icon">⚒</span>Tools &amp; equipment</button>
+      </nav>
+      <div class="sidebar-divider"></div>
+      <div class="workspace-label">YOUR ACCOUNT</div>
+      <nav class="nav-list">
+        <button class="nav-link active" data-page="wallet"><span class="nav-icon">▣</span>Buyer wallet</button>
+        <button class="nav-link" data-page="rewards"><span class="nav-icon">✳</span>Rewards <span class="nav-count gold">840</span></button>
+        <button class="nav-link" data-page="assistant"><span class="nav-icon">✧</span>Farm assistant<span class="online-dot"></span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><div class="help-icon">♡</div><strong>Need a hand?</strong><p>Your farm assistant is always here to help.</p><button data-go="assistant">Chat with assistant <span>↗</span></button></div>
+        <button class="profile-mini" id="profile-switch"><span class="avatar">RK</span><span><strong>Ravi Kumar</strong><small>Farmer · Shivamogga</small></span><span class="chevron">⌄</span></button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="menu-toggle" aria-label="Toggle menu">☰</button>
+        <div class="breadcrumbs"><span>Workspace</span><b>/</b><strong id="crumb">Buyer wallet</strong></div>
+        <div class="topbar-actions"><div class="language-select"><span>◎</span><select id="language" aria-label="Choose language"><option>English</option><option>ಕನ್ನಡ</option><option>हिन्दी</option><option>தமிழ்</option><option>తెలుగు</option></select></div><button class="icon-button notification" aria-label="Notifications">♧<i></i></button><span class="top-avatar">RK</span></div>
+      </header>
+      <div class="content" id="content"><div class="heading-row"><div><div class="eyebrow">BUYER ACCOUNT</div><h1 class="page-title">Prepaid wallet</h1><p class="page-subtitle">A simple, transparent way to pay for accepted bids.</p></div><div class="heading-actions"><button class="btn" data-go="marketplace">Browse crops ↗</button></div></div><div class="dashboard-grid"><section><div class="wallet-card"><div class="eyebrow">AVAILABLE BALANCE</div><div class="wallet-balance">₹14,000</div><p>Use your wallet for eligible purchases and accepted bids.</p><button class="btn btn-primary" data-action="add-funds">＋ Add funds</button><div class="wallet-meta"><span>Account holder</span><strong>Ravi Kumar</strong><span>Demo wallet · •••• 2048</span></div></div><div class="buyer-notice section-gap">Demo only: adding funds below uses a simulated payment flow. No real payment is made.</div></section><section class="panel"><div class="panel-head"><div><h2 class="panel-title">Wallet benefits</h2><div class="panel-caption">Your account at a glance</div></div></div><div class="activity-list"><div class="activity-item"><span class="activity-icon">✓</span><div><strong>Clear payment history</strong><p>Every transaction is recorded.</p></div></div><div class="activity-item"><span class="activity-icon">▣</span><div><strong>Digital receipts</strong><p>Keep a record of your purchases.</p></div></div><div class="activity-item"><span class="activity-icon">↺</span><div><strong>Refund tracking</strong><p>Eligible cancelled orders are recorded.</p></div></div></div></section></div><section class="panel section-gap"><div class="panel-head"><div><h2 class="panel-title">Recent transactions</h2><div class="panel-caption">Your wallet activity</div></div></div><div class="table-scroll"><table class="data-table"><thead><tr><th>TRANSACTION</th><th>DATE</th><th>REFERENCE</th><th>AMOUNT</th></tr></thead><tbody><tr><td>Demo wallet top-up</td><td>1/12/2026</td><td>DEMO-672820</td><td class="amount-green">+₹1,500</td></tr></tbody></table></div></section></div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status">Compact power tiller added to your saved offers.</div>
+  <div class="modal-backdrop" id="modal-backdrop" aria-hidden="true"><section class="modal" id="modal" role="dialog" aria-modal="true"><div class="modal-head"><div><h2>Add funds</h2><p>Simulated payment for this front end demo.</p></div><button class="modal-close" data-action="close">×</button></div><form id="funds-form"><div class="field"><label>Amount (₹)</label><input name="amount" type="number" min="100" max="100000" step="100" value="1000" required=""></div><p class="form-note">No payment gateway is connected. This will only update the demo balance saved in your browser.</p><div class="modal-actions"><button type="button" class="btn" data-action="close">Cancel</button><button class="btn btn-primary">Simulate top-up</button></div></form></section></div>
+  <script src="./agri connect namma hack_files/i18n.js.download"></script>
+  <script src="./agri connect namma hack_files/app.js.download"></script>
+
+
+</body></html>
